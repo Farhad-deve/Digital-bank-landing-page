@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Digitalbank landing page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body class="mar-0">
+
+  <header class="pad-tb-1-5r s-pad d-flex just-c-s-b align-i-c pos-r bg-w">
+    <div>
+      <a href="index.html">
+        <img src="images/logo-dark.svg" alt="">
+      </a>
+    </div>
+
+    <div>
+      <img src="images/icon-hamburger.svg" alt="" class="only-mob hamburger">
+      <img src="images/icon-close.svg" alt="" class="only-mob close-btn">
+      <nav class="d-flex gap-2r sidebar z-index-1 trans-all-03-ea">
+        <li>
+          <a href="#" class="color-gray600">Home</a>
+        </li>
+
+        <li>
+          <a href="#" class="color-gray600">About</a>
+        </li>
+
+        <li>
+          <a href="#" class="color-gray600">Contact</a>
+        </li>
+
+        <li class="only-mob">
+          <a href="#" class="color-gray600">Blog</a>
+        </li>
+
+        <li>
+          <a href="#" class="color-gray600">Careers</a>
+        </li>
+      </nav>
+    </div>
+
+    <div class="only-des">
+      <button class="pad-07-1-5r bg-green500-cyan400-gr">
+        <a href="#" class="color-w">Request Invite</a>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="s-pad bg-gray50 sec-1 d-flex align-i-c pos-r flex-end-mob pad-tb-1-5r">
+      <div class="d-flex flex-column gap-1r text-center-mob flex-column-mob align-i-c-mob">
+        <h1 class="color-blue950 font-w-400 big-text trans-all-03-ea mar-0">Next generation<br> digital banking</h1>
+        <p class="color-gray600 line-height-1-5r">
+          Take your financial life online. Your Digitalbank<br>
+          account will be a one-stop-shop for spending,<br class="only-mob"> saving,<br class="only-des">
+          budgeting, investing, and much more.
+        </p>
+        <button class="pad-07-1-5r bg-green500-cyan400-gr">
+          <a href="#" class="color-w">Request Invite</a>
+        </button>
+      </div>
+
+      <img src="images/image-mockups.png" alt="" class="z-index-1 hero-img pos-a point-event-none">
+
+      <picture>
+        <!-- Mobile -->
+        <source srcset="images/bg-intro-mobile.svg" media="(max-width: 480px)">
+        <!-- Desktop -->
+        <source srcset="images/bg-intro-desktop.svg" media="(min-width: 769px)">
+        <img src="images/bg-intro-desktop.svg" alt="" class="height-auto bg-phone-des pos-a">
+      </picture>
+
+    </section>
+
+    <section class="bg-gray100 s-pad pad-tb-4r sec-2 d-flex flex-column gap-2r">
+      <div class="d-flex flex-column text-center-mob">
+        <h1 class="color-blue950 font-w-400 smaller-text">Why choose<br class="only-mob"> Digitalbank?</h1>
+        <p class="color-gray600 line-height-1-5r">
+          We leverage Open Banking to turn your bank account into your financial hub.<br class="only-des">
+          Control your finances like never before.
+        </p>
+      </div>
+
+      <div class="d-flex just-c-s-b align-i-c flex-column-mob text-center-mob gap-2r">
+
+        <div class="d-flex flex-column">
+          <div>
+            <img src="images/icon-online.svg" alt="">
+          </div>
+          <h2 class="color-blue950 font-w-400">Online Banking</h2>
+          <p class="color-gray600 line-height-1-5r mar-0">
+            Our modern web and mobile<br class="only-des">
+            applications allow<br class="only-mob"> you to keep<br class="only-des">
+            track of your finances wherever<br>
+            you are in the world.
+          </p>
+        </div>
+
+        <div class="d-flex flex-column">
+          <div>
+            <img src="images/icon-budgeting.svg" alt="">
+          </div>
+          <h2 class="color-blue950 font-w-400">Simple Budgeting</h2>
+          <p class="color-gray600 line-height-1-5r mar-0">
+            See exactly where your money<br class="only-des">
+            goes each month. Receive<br class="only-des">
+            notifications when you're close to<br class="only-des">
+            hitting your limits.
+          </p>
+        </div>
+
+        <div>
+          <div>
+            <img src="images/icon-onboarding.svg" alt="">
+          </div>
+          <h2 class="color-blue950 font-w-400">Fast Onboarding</h2>
+          <p class="color-gray600 line-height-1-5r mar-0">
+            We don't do branches. Open your<br class="only-des">
+            account in minutes online and start<br class="only-des">
+            taking control of your finances<br class="only-des">
+            right away.
+          </p>
+        </div>
+
+        <div class="d-flex flex-column">
+          <div>
+            <img src="images/icon-api.svg" alt="">
+          </div>
+          <h2 class="color-blue950 font-w-400">Open API</h2>
+          <p class="color-gray600 line-height-1-5r mar-0">
+            Manage your savings, investments,<br class="only-des">
+            pension, and much more from one<br class="only-des">
+            account. Tracking your money has<br class="only-des">
+            never been easier.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-gray50 s-pad pad-tb-4r d-flex flex-column gap-2r">
+      <h1 class="smaller-text color-blue950 font-w-400">Latest Articles</h1>
+
+      <div class="d-flex just-c-s-b align-i-c gap-2r flex-column-mob">
+
+        <div class="bg-w d-flex flex-column card">
+          <div>
+            <img src="images/image-currency.jpg" alt="" class="width-100">
+          </div>
+          <div class="pad-1">
+            <p class="color-gray600">By Claire Robinson</p>
+            <h3 class="font-w-400">
+              <a href="#" class="color-blue950 trans-all-03-ea card-link">
+                Receive money in any<br> currency with no fees
+              </a>
+            </h3>
+            <p class="color-gray600 line-height-1-5r mar-0">
+              The world is getting smaller and<br>
+              we're becoming more mobile. So<br>
+              why should you be forced to only<br>
+              recieve money in a single ...
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-w d-flex flex-column card">
+          <div>
+            <img src="images/image-restaurant.jpg" alt="" class="width-100">
+          </div>
+          <div class="pad-1">
+            <p class="color-gray600">By Wilson Hutton</p>
+            <h3 class="font-w-400">
+              <a href="#" class="color-blue950 trans-all-03-ea card-link">
+                Treat yourself without<br>
+                worrying about money
+              </a>
+            </h3>
+            <p class="color-gray600 line-height-1-5r mar-0">
+              Our simple budgeting feature<br>
+              allows you to seperate out your<br>
+              spending and set realistic limits<br>
+              each month. That means you ...
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-w d-flex flex-column card">
+          <div>
+            <img src="images/image-plane.jpg" alt="" class="width-100">
+          </div>
+          <div class="pad-1">
+            <p class="color-gray600">By Wilson Hutton</p>
+            <h3 class="font-w-400">
+              <a href="#" class="color-blue950 trans-all-03-ea card-link">
+                Take your Digitalbank card<br>
+                whereever you go
+              </a>
+            </h3>
+            <p class="color-gray600 line-height-1-5r mar-0">
+              We want you to enjoy your<br>
+              travels. This is why we don't<br>
+              charge any fees on purchases<br>
+              while you're abroad. We'll even ...
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-w d-flex flex-column card">
+          <div>
+            <img src="images/image-confetti.jpg" alt="" class="width-100">
+          </div>
+          <div class="pad-1">
+            <p class="color-gray600">By Claire Robinson</p>
+            <h3 class="font-w-400">
+              <a href="#" class="color-blue950 trans-all-03-ea card-link">
+                Our invite-only Beta accounts<br>
+                are now live!
+              </a>
+            </h3>
+            <p class="color-gray600 line-height-1-5r mar-0">
+              After a lot of hard work by the<br>
+              whole team, we're excited to<br>
+              launch our closed beta. It's easy<br>
+              to request an invite through ...
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-blue950 s-pad pad-tb-4r d-flex just-c-s-b flex-column-mob align-i-c-mob">
+    <div class="d-flex gap-5r flex-column-mob text-center-mob">
+
+      <div class="d-flex flex-column gap-3r">
+        <a href="index.html">
+          <img src="images/logo-light.svg" alt="">
+        </a>
+
+        <div class="d-flex gap-1r">
+          <a href="#">
+            <img src="images/icon-facebook.svg" alt="" class="trans-all-03-ea social-icon">
+          </a>
+          <a href="#">
+            <img src="images/icon-youtube.svg" alt="" class="trans-all-03-ea social-icon">
+          </a>
+          <a href="#">
+            <img src="images/icon-twitter.svg" alt="" class="trans-all-03-ea social-icon">
+          </a>
+          <a href="#">
+            <img src="images/icon-pinterest.svg" alt="" class="trans-all-03-ea social-icon">
+          </a>
+          <a href="#">
+            <img src="images/icon-instagram.svg" alt="" class="trans-all-03-ea social-icon">
+          </a>
+        </div>
+      </div>
+
+      <div class="d-flex gap-3r flex-column-mob">
+        <div class="d-flex flex-column gap-1r">
+          <a href="#" class="color-gray50 trans-all-03-ea f-link">About Us</a>
+          <a href="#" class="color-gray50 trans-all-03-ea f-link">Contact</a>
+          <a href="#" class="color-gray50 trans-all-03-ea f-link">Blog</a>
+        </div>
+
+        <div class="d-flex flex-column gap-1r">
+          <a href="#" class="color-gray50 trans-all-03-ea f-link">Careers</a>
+          <a href="#" class="color-gray50 trans-all-03-ea f-link">Support</a>
+          <a href="#" class="color-gray50 trans-all-03-ea f-link">Privacy Policy</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="d-flex flex-column gap-1r flex-end align-i-c-mob">
+      <button class="pad-07-1-5r bg-green500-cyan400-gr">
+        <a href="#" class="color-w">Request Invite</a>
+      </button>
+      <p class="color-gray600">© Digitalbank. All Rights Reserved</p>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
